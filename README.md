@@ -11,9 +11,10 @@ GitHub Pages. The current site lives in
   (once GitHub Pages is enabled for this repo: Settings → Pages → Deploy from
   branch `main`, folder `/ (root)`). All pages carry `noindex`, so search
   engines should leave it out.
-- **All images in one download:** `images.zip` under
-  [Releases](https://github.com/Effective-Altruism-Heidelberg/old-squarespace-website/releases)
-  (74 images in original resolution, readable file names, ~55 MB).
+- **All images in one download:**
+  [`images.zip`](https://github.com/Effective-Altruism-Heidelberg/old-squarespace-website/raw/main/images.zip)
+  (74 images in original resolution, readable file names, ~55 MB). The same
+  images are also used by the pages under `images.squarespace-cdn.com/`.
 
 ## Contents
 
